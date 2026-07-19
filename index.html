@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Chrono-Leap: Mobile Edition</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Chrono-Leap Mobile Edition">
+      <header class="hud-bar">
+        <div class="hud-chip">
+          <span class="hud-label">Loop</span>
+          <strong id="loopReadout">01</strong>
+        </div>
+        <div class="hud-timer" id="timerReadout">04:00</div>
+        <button class="icon-button" id="pauseButton" type="button" aria-label="Pause loop" title="Pause loop">
+          <span id="pauseIcon">II</span>
+        </button>
+      </header>
+
+      <section class="canvas-wrap" id="canvasWrap">
+        <canvas id="gameCanvas" width="720" height="720" aria-label="Game view"></canvas>
+        <div class="toast-line" id="toastLine" aria-live="polite"></div>
+      </section>
+
+      <section class="status-strip" aria-label="Run status">
+        <div>
+          <span>HP</span>
+          <strong id="hpReadout">6/6</strong>
+        </div>
+        <div>
+          <span>Scrap</span>
+          <strong id="scrapReadout">0</strong>
+        </div>
+        <div>
+          <span>Keys</span>
+          <strong id="keyReadout">0</strong>
+        </div>
+        <div>
+          <span>Data</span>
+          <strong id="dataReadout">0</strong>
+        </div>
+      </section>
+
+      <nav class="mode-tabs" aria-label="Mode">
+        <button class="tab-button active" id="mapTab" type="button">City</button>
+        <button class="tab-button" id="blueprintTab" type="button">Blueprint</button>
+        <button class="tab-button" id="resetTab" type="button">Leap</button>
+      </nav>
+
+      <section class="panel" id="actionPanel" aria-live="polite"></section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
